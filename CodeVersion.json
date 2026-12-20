@@ -1,6 +1,6 @@
 {
   "name": "ANALYTIX",
-  "version": "26.5.15",
+  "version": "26.5.15.2",
   "script_url": "https://raw.githubusercontent.com/miauhack1234/ANALYTIX/refs/heads/main/ANALYTIX.lua",
-  "changelog": "ANALYTIX v26.5.15: synchronized script and manifest versions; updater pauses when the two GitHub files differ."
+  "changelog": "ANALYTIX 26.5.15.2: version displayed dynamically in the Roblox window title and startup console."
 }
