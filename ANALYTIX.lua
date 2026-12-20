@@ -26,7 +26,7 @@ local UserInputService = game:GetService("UserInputService")
 local HttpService = game:GetService("HttpService")
 
 -- ANALYTIX updater : le script et CodeVersion.json doivent publier la meme version.
-local ANALYTIX_VERSION = "26.5.13.1.22222222222222222222"
+local ANALYTIX_VERSION = "26.5.13"
 local VERSION_URL = "https://raw.githubusercontent.com/miauhack1234/ANALYTIX/refs/heads/main/CodeVersion.json"
 local SCRIPT_URL = "https://raw.githubusercontent.com/miauhack1234/ANALYTIX/refs/heads/main/ANALYTIX.lua"
 
