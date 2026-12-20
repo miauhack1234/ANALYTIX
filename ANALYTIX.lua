@@ -1,5 +1,5 @@
 --[[
-    ANALYTIX v5.13
+    ANALYTIX v26.5.13
     Roblox Studio - LocalScript
     Analyseur local en lecture seule pour ton propre jeu.
 
@@ -26,7 +26,7 @@ local UserInputService = game:GetService("UserInputService")
 local HttpService = game:GetService("HttpService")
 
 -- ANALYTIX updater : le script et CodeVersion.json doivent publier la meme version.
-local ANALYTIX_VERSION = "5.13"
+local ANALYTIX_VERSION = "26.5.13"
 local VERSION_URL = "https://raw.githubusercontent.com/miauhack1234/ANALYTIX/refs/heads/main/CodeVersion.json"
 local SCRIPT_URL = "https://raw.githubusercontent.com/miauhack1234/ANALYTIX/refs/heads/main/ANALYTIX.lua"
 
@@ -232,7 +232,7 @@ make("UIGradient", {
 
 local title = make("TextLabel", {
     Position = UDim2.fromOffset(16, 0), Size = UDim2.new(1, -150, 1, 0),
-    BackgroundTransparency = 1, Text = "◆  ANALYTIX  /  v5.13  •  CYBER EDITION",
+    BackgroundTransparency = 1, Text = "◆  ANALYTIX  /  v26.5.13  •  CYBER EDITION",
     TextColor3 = COLORS.Accent, Font = Enum.Font.Code, TextSize = 15,
     TextXAlignment = Enum.TextXAlignment.Left,
 }, top)
@@ -403,7 +403,7 @@ label(consoleFrame, "CONSOLE / JOURNAL EN DIRECT", UDim2.fromOffset(12, 6), UDim
 local consoleClear = button(consoleFrame, "EFFACER", UDim2.new(1, -78, 0, 4), UDim2.fromOffset(66, 22), function() end, false)
 local console = make("TextLabel", {
     Position = UDim2.fromOffset(12, 28), Size = UDim2.new(1, -24, 1, -38),
-    BackgroundTransparency = 1, Text = "[SYSTEM] ANALYTIX v5.13 initialisé.\n[INFO] Prêt à analyser les objets accessibles.",
+    BackgroundTransparency = 1, Text = "[SYSTEM] ANALYTIX v26.5.13 initialisé.\n[INFO] Prêt à analyser les objets accessibles.",
     TextColor3 = COLORS.Text, Font = Enum.Font.Code, TextSize = 11,
     TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Top,
     TextWrapped = true,
@@ -909,7 +909,7 @@ exportButton.MouseButton1Click:Connect(function()
         safeCounts[tostring(name)] = tonumber(count) or 0
     end
     local payload = {
-        format = "XENO_JSON", version = "5.13",
+        format = "XENO_JSON", version = "26.5.13",
         exportedAt = os.date("!%Y-%m-%dT%H:%M:%SZ"),
         scanned = tonumber(state.scanned) or 0,
         matched = tonumber(state.matched) or 0,
@@ -992,7 +992,7 @@ end)
 -- Export unique Markdown contenant les quatre formats.
 exportMdButton.MouseButton1Click:Connect(function()
     local payload = {
-        format = "XENO_JSON", version = "5.13",
+        format = "XENO_JSON", version = "26.5.13",
         exportedAt = os.date("!%Y-%m-%dT%H:%M:%SZ"),
         scanned = state.scanned, matched = state.matched,
         counts = state.counts, results = state.results,
@@ -1098,7 +1098,7 @@ local function buildJsonExport()
     local safeCounts = {}
     for name, count in pairs(state.counts) do safeCounts[tostring(name)] = tonumber(count) or 0 end
     local payload = {
-        format = "XENO_JSON", version = "5.13", exportedAt = os.date("!%Y-%m-%dT%H:%M:%SZ"),
+        format = "XENO_JSON", version = "26.5.13", exportedAt = os.date("!%Y-%m-%dT%H:%M:%SZ"),
         scanned = tonumber(state.scanned) or 0, matched = tonumber(state.matched) or 0,
         counts = safeCounts, results = safeResults,
     }
