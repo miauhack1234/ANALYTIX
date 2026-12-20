@@ -1,5 +1,5 @@
 --[[
-    ANALYTIX v26.5.15
+    ANALYTIX v26.5.15.2
     Roblox Studio - LocalScript
     Analyseur local en lecture seule pour ton propre jeu.
 
@@ -246,7 +246,7 @@ make("UIGradient", {
 
 local title = make("TextLabel", {
     Position = UDim2.fromOffset(16, 0), Size = UDim2.new(1, -150, 1, 0),
-    BackgroundTransparency = 1, Text = "◆  ANALYTIX  /  v26.5.15  •  CYBER EDITION",
+    BackgroundTransparency = 1, Text = "◆  ANALYTIX  /  v" .. ANALYTIX_VERSION .. "  •  CYBER EDITION",
     TextColor3 = COLORS.Accent, Font = Enum.Font.Code, TextSize = 15,
     TextXAlignment = Enum.TextXAlignment.Left,
 }, top)
@@ -417,7 +417,7 @@ label(consoleFrame, "CONSOLE / JOURNAL EN DIRECT", UDim2.fromOffset(12, 6), UDim
 local consoleClear = button(consoleFrame, "EFFACER", UDim2.new(1, -78, 0, 4), UDim2.fromOffset(66, 22), function() end, false)
 local console = make("TextLabel", {
     Position = UDim2.fromOffset(12, 28), Size = UDim2.new(1, -24, 1, -38),
-    BackgroundTransparency = 1, Text = "[SYSTEM] ANALYTIX v26.5.15 initialisé.\n[INFO] Prêt à analyser les objets accessibles.",
+    BackgroundTransparency = 1, Text = "[SYSTEM] ANALYTIX v" .. ANALYTIX_VERSION .. " initialisé.\n[VERSION] Version chargée : " .. ANALYTIX_VERSION .. "\n[INFO] Prêt à analyser les objets accessibles.",
     TextColor3 = COLORS.Text, Font = Enum.Font.Code, TextSize = 11,
     TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Top,
     TextWrapped = true,
