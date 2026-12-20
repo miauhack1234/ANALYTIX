@@ -2,5 +2,5 @@
   "name": "ANALYTIX",
   "version": "26.5.15",
   "script_url": "https://raw.githubusercontent.com/miauhack1234/ANALYTIX/refs/heads/main/ANALYTIX.lua",
-  "changelog": "Adds GitHub publication consistency checks: if ANALYTIX.lua and CodeVersion.json versions differ, update is paused until both files match."
+  "changelog": "ANALYTIX v26.5.15: synchronized script and manifest versions; updater pauses when the two GitHub files differ."
 }
