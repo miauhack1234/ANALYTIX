@@ -1,5 +1,5 @@
 --[[
-    ANALYTIX v26.5.13
+    ANALYTIX v26.5.13.1
     Roblox Studio - LocalScript
     Analyseur local en lecture seule pour ton propre jeu.
 
