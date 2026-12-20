@@ -1,6 +1,6 @@
 {
   "name": "ANALYTIX",
-  "version": "26.5.13",
+  "version": "26.5.14",
   "script_url": "https://raw.githubusercontent.com/miauhack1234/ANALYTIX/refs/heads/main/ANALYTIX.lua",
-  "changelog": "Initial release with version checking and automatic update support."
+  "changelog": "Adds GitHub publication consistency checks: if ANALYTIX.lua and CodeVersion.json versions differ, update is paused until both files match."
 }
